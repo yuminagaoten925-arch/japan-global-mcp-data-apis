@@ -1,5 +1,7 @@
 # Japan & Global Browserless Data APIs for AI Agents & MCP (`jp-data`)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/yuminagaoten925-arch/japan-global-mcp-data-apis)
+
 A production suite of **14 fast, browserless, JSON-first data APIs** hosted on [Apify Store (`jp-data`)](https://apify.com/jp-data) — all equipped with **1-click public example tasks**, **Apify Store tier discounts**, and **Pay-Per-Event pricing**.
 
 Built for **AI Agents (Claude MCP / Cursor / LangChain / CrewAI)**, **n8n / Make automations**, **Japan e-commerce repricing**, and **US quant / pharma regulatory research**.
