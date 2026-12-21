@@ -1,0 +1,7 @@
+FROM node:22-alpine
+
+WORKDIR /app
+COPY package.json index.js ./
+
+ENV NODE_ENV=production
+ENTRYPOINT ["node", "index.js"]

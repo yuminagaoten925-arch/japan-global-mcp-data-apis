@@ -1,0 +1,18 @@
+{
+  "name": "japan-global-mcp-data-apis",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP stdio server exposing 14 Japan & Global browserless data APIs hosted on Apify Store (jp-data/*).",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "japan-global-mcp-data-apis": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "FURINKAZAN CO., LTD.",
+  "license": "MIT"
+}
